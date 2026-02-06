@@ -1,5 +1,3 @@
-Acerca de
-
 El Sistema de Administración de Citas para un Consultorio Clínico es una aplicación desarrollada en Java que permite gestionar de forma básica las operaciones necesarias para la organización de citas médicas dentro de un consultorio.
 
 La aplicación fue diseñada como un programa de consola, con el objetivo de reforzar los conceptos de programación estructurada y orientada a objetos, así como el manejo de archivos para la persistencia de información. El sistema permite registrar doctores, pacientes y citas, asociando cada cita con un doctor y un paciente específicos.
